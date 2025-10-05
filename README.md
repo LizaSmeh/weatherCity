@@ -1,12 +1,27 @@
-# React + Vite
+# 🌦️ WeatherCity
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Простое и стильное приложение для поиска погоды по названию города.  
+Построено на **React + TypeScript**, с использованием **Material UI** и **OpenWeatherMap API**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Возможности
 
-## Expanding the ESLint configuration
+- 🔍 Поиск погоды по городу  
+- ⏳ Дебаунс ввода (задержка 700 мс)  
+- ⚙️ Типизация через TypeScript  
+- 🧱 Чистая архитектура с хуками и компонентами  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Используемые технологии
+
+| Технология | Назначение |
+|-------------|------------|
+| React | UI-фреймворк |
+| TypeScript | Строгая типизация |
+| Material UI | Компоненты интерфейса |
+| OpenWeatherMap API | Источник погодных данных |
+| Vite | Сборка проекта |
+| Fetch API | HTTP-запросы |
+

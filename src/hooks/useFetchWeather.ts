@@ -1,5 +1,6 @@
-import {API_KEY} from '../constants/keyApi';
 import { useState } from 'react';
+
+const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY;
 
 interface Weather {
   name: string;
